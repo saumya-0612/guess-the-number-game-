@@ -1,4 +1,5 @@
-# guess-the-number-game-(MY SECOND PROJECT)
+# guess-the-number-game-
+[my second project]
 --> In this game you have to guess a random number between 1 to 100
 -->If your chosen number is higher then the number which you have to guess then it says LOWER
 --> If your chosen number is lower then the number which you have to guess then it says HIGHER
